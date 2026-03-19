@@ -1,0 +1,17 @@
+{
+  "name": "chaibackend",
+  "version": "1.0.0",
+  "description": "A basic app to deploy",
+  "keywords": [],
+  "license": "ISC",
+  "author": "Vishal Goswami",
+  "type": "commonjs",
+  "main": "second.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
